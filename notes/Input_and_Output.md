@@ -522,13 +522,21 @@ valid integer representation.
   Concept     Purpose
   ----------- ----------------------------
   `print()`   Display output
+
   `input()`   Accept user input
+
   `sep`       Separate printed values
+
   `end`       Control ending character
+
   `int()`     Convert to integer
+
   `float()`   Convert to decimal
+
   `f""`       Format strings
+
   `\n`        New line
+  
   `:.2f`      Display two decimal places
 
 ------------------------------------------------------------------------
