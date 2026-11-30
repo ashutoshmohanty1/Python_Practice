@@ -1,6 +1,6 @@
-## Lession 1: Introduction to Python ##
+# Lession 1: Introduction to Python #
 
-# 1. What is Python ? #
+## 1. What is Python ? ##
 - Python is a high-level, general-purpose programming language.
 - It is popular because its syntax is simple and easy to understand.
 - It was created by Guido van Rossum, and released in 1991.
@@ -13,14 +13,15 @@ print("Hello World")
 Output:
 `Hello World`
 
-# 2. Why should we learn Python ? #
+## 2. Why should we learn Python ? ##
 - Artificial Intelligence ( AI and  Machine learning )
 - Web Development ( Django, Flask, FastAPI )
 - Data Science ( Pandas, NumPy )
 - Automation (Scripts and repetitive tasks)
 
-# 3. Features of Python
+## 3. Features of Python ##
 | Feature | Explanation |
+| ------- | :----------:|
 | Easy to learn | Simple Syntax |
 | Interpreted | Executed by the Python interpreter |
 | High-level | Hides many low-level details |
@@ -28,7 +29,9 @@ Output:
 | Object-oriented | Supports classes and objects |
 | Cross-platform | Runs on Windows, Linux, macOS |
 
-# 4. Install Python #
+
+
+## 4. Install Python ##
 
 1. Open the official website: https://www.python.org/downloads/
 2. Download the latest stable Python version for Windows.
