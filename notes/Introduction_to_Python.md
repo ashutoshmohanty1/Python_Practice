@@ -37,9 +37,9 @@ Output:
 Add Python to PATH
 4. Open PowerShell or Command Prompt.
 `python --version`
-Check pip:
+- Check pip:
 `pip --version`
-If the python command doesn't work, try:
+- If the python command doesn't work, try:
 `py --version`
 5. first Python program
 - Create a file named: hello.py
