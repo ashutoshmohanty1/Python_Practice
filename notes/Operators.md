@@ -185,8 +185,8 @@ else:
 - Membership operators check whether a value exists inside a sequence, such as a string, list, or tuple.
 
 >There are two membership operators:
-    >>in
-    >>not in
+* in
+* not in
 
 Example with a string:
 ```python
@@ -224,8 +224,8 @@ else:
 - Identity operators check whether two variables refer to the same object in memory.
 
 >There are two identity operators:
-    >>is
-    >>is not
+* is
+* is not
 
 Example:
 ```python
