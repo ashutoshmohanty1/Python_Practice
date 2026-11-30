@@ -25,6 +25,7 @@ Bhubaneswar
 
 ## 2. Rules for naming variables ##
 - Python has some rules for variable names.
+
 | Rule | Example |
 | ---- | :-----: |
 | Can contain letters | name |
