@@ -1,0 +1,9 @@
+a = 15
+b = 4
+
+print(a + b)        #   19
+print(a - b)        #   11
+print(a * b)        #   60
+print(a / b)        #   3.75
+print(a // b)       #   3
+print(a % b)        #   3
