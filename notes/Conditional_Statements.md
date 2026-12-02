@@ -171,19 +171,12 @@ As soon as one condition is true, its block executes and the remaining condition
 
 Let's visualize:
 >                   marks >= 90
-
 >  True -> Grade A             False🔽
-
 >                   marks >= 75
-
 >  True -> Grade B             False🔽
-
 >                   marks >= 60
-
 >  True -> Grade C             False🔽
-
 >                   marks >= 40
-
 >  True -> Grade D             False🔽
 >                   else -> Fail
 
