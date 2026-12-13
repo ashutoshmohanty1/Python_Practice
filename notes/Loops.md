@@ -1,0 +1,306 @@
+# Lesson 6 – Loop in Python
+
+## 1. What are loops in python?
+* A loop is used to execute a block of code repeatedly until a particular condition is met or a sequence is complete.
+
+### Without loops:
+```python
+print("Hello")
+print("Hello")
+print("Hello")
+print("Hello")
+print("Hello")
+```
+Here, we write the same statement five times.
+
+### With loops:
+```python
+for i in range(5):
+    print("Hello")
+```
+Output:
+```text
+Hello
+Hello
+Hello
+Hello
+Hello
+```
+Both produce the same output, but loops make our code shorter, cleaner, and easier to maintain.
+
+------------------
+
+### Why do we use loops ?
+1. To avoid writing repetitive code.
+2. To process multiple values.
+3. To perform repetitive calculations.
+4. To work with lists, strings, and other collections.
+5. To build real-world applications.
+-----------------
+
+## 2. Types of loops in Python
+Python mainly provide two types of loops:
+
+# Lesson 6 – Part 1: For Loop in Python
+
+### 1. For loop
+Used when we want to iterate over a sequence or repeat something a known number of times.
+```python
+for i in range(5):
+    print(i)
+```
+
+### 2. while loop
+Used when we want to repeat something as long as a condition is True.
+```python
+i = 1
+
+while i <= 5:
+    print(i)
+    i += 1
+```
+-----------------
+
+## 3. for loop
+The for loop executes a block of code for every item in a sequence.
+
+Syntax
+```python
+for variable in sequence:
+    # code to execute
+```
+### Let's understand with an example:
+```python
+for i in range(5):
+    print(i)
+```
+Output:
+```text
+0
+1
+2
+3
+4
+```
+
+### Example 2: Print numbers from 1 to 10
+```python
+for i in range(1, 11):
+    print(i)
+```
+Output:
+```text
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+```
+### Example 3: Print a name 5 times
+```python
+for i in range(5):
+    print("Python")
+```
+
+### Example 4: Sum of numbers from 1 to 10
+```python
+total = 0
+
+for i in range(1, 11):
+    total += i
+
+print("Total:", total)
+```
+Output:
+```text
+Total: 55
+```
+
+---------------------------
+## 4. Important: range() function
+- The `range()` function generates a sequence of numbers.
+- It is commonly used with `for` loops.
+- There are three ways to use `range()`.
+
+### 1. range(stop)
+```python
+for i in range(5):
+    print(i)
+```
+output: `0 1 2 3 4`
+
+### 2. range(start, stop)
+```python
+for i in range(1, 6):
+    print(i)
+```
+Output: `1 2 3 4 5`
+
+### 3. range(start, stop, step)
+```python
+for i in range(1, 11, 2):
+    print(i)
+```
+Output:
+```text
+1
+3
+5
+7
+9
+```
+
+> Here:
+>> start = starting number.
+>> stop = ending boundary (not included).
+>> step = difference between numbers.
+
+You can also count backwards:
+```python
+for i in range(10, 0, -1):
+    print(i)
+```
+Output: `10, 9, 8, 7, 6, 5, 4, 3, 2, 1`
+
+## 5. Important rules to remember
+- Python indexing starts from 0.
+- The `stop` value in `range()` is excluded.
+- The step can be positive or negative.
+- A `for` loop automatically moves to the next item.
+- Indentation is mandatory in Python loops.
+
+---------------------------------------------
+
+# Lesson 6 – Part 2: while Loop in Python
+## 1. What is a While loop ?
+- A while loop is used to execute a block of code repeatedly as long as a given condition is True.
+
+In simple words:
+- While the condition is True, keep executing the code.
+
+### Example: Print numbers from 1 to 5
+```python
+i = 1
+
+while i <= 5:
+    print(i)
+    i += 1
+```
+Output:
+```text
+1
+2
+3
+4
+5
+```
+-------------------
+## 2. Syntax of while loop
+```python
+while condition:
+    # code to execute
+    # update condition
+```
+- There are three important things:
+1. Initialize a variable.
+2. Check the condition.
+3. Update the variable inside the loop.
+- If you forget to update the variable, you may create an infinite loop.
+
+-------------
+## 3. More examples
+### Example 1: Print numbers from 1 to 10
+```python
+i = 1
+
+while i <= 10:
+    print(i)
+    i += 1
+```
+
+### Example 2: Print even numbers from 1 to 20
+```python
+i = 2
+
+while i <= 20:
+    print(i)
+    i += 2
+```
+Output:
+```text
+2
+4
+6
+8
+10
+12
+14
+16
+18
+20
+```
+
+### Example 3: Print numbers in reverse order
+```python
+i = 10
+
+while i >= 1:
+    print(i)
+    i -= 1
+```
+Output:
+```text
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+```
+
+### Example 4: Sum of numbers from 1 to 10
+```python
+i = 1
+total = 0
+
+while i <= 10:
+    total += i
+    i += 1
+
+print("Total:", total)
+```
+Output:
+```text
+Total: 55
+```
+
+----------------------
+## 4. What is an infinite loop?
+- An infinite loop is a loop that never stops because its condition always remains True.
+
+Example:
+```python
+i = 1
+
+while i <= 5:
+    print(i)
+```
+Here, we forgot:
+`i += 1`
+
+- Therefore, `i` always remains 1, and the condition is always True.
+- `Warning:` This program will keep printing 1 until you interrupt it.
+- To stop a running Python program in your terminal, press `Ctrl + C`.
+
+
+
+
