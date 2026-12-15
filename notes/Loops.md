@@ -460,10 +460,59 @@ Notice that we increment i before continue. This is important in a while loop. O
 
 ----------------------------------------------
 
+## 3. pass statement
+* The `pass` statement does absolutely nothing.
+* It is used as a placeholder when Python requires a statement, but you don't want to write the actual code yet.
 
+### Example 1: Using pass in a for loop
+```python
+for i in range(1, 6):
+    if i == 3:
+        pass
 
+    print(i)
+```
+Output:
+```text
+1
+2
+3
+4
+5
+```
+__Why does it print 3?__
 
+Because `pass` does not skip or stop anything. Python simply moves to the next statement.
+-------------------------------
 
+### Example 2: Empty while loop
+```python
+i = 1
 
+while i <= 5:
+    pass
+```
+[!Warning]
+This creates an infinite loop because `i` never changes.
+-------------------------------
 
+### Example 3: Placeholder for future code
+```python
+age = 20
 
+if age >= 18:
+    pass
+else:
+    print("Not eligible")
+```
+Here, `pass` means we haven't implemented the logic for eligible users yet.
+------------------------------------
+
+## 4. Difference between break, continue, and pass
+This is very important for interviews and practical programming.
+
+| Statement | What it does |
+| :-------- | -----------: |
+| break | Terminates the entire nearest loop |
+| continue | Skips the current iteration |
+| pass | Does nothing; acts as a placeholder |
