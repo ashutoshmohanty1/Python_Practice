@@ -380,6 +380,88 @@ Number found!
 * **Remember:** `break` terminates the nearest enclosing loop, not just the current iteration.
 --------------------------------------------
 
+## 2. continue statement
+- The continue statement is used to skip the current iteration and move to the next iteration of the loop.
+- Unlike `break`, it does not terminate the entire loop.
+
+### Example 1: Skip number 5
+```python
+for i in range(1, 11):
+    if i == 5:
+        continue
+
+    print(i)
+```
+Output:
+```text
+1
+2
+3
+4
+6
+7
+8
+9
+10
+```
+__What happened?__
+- Python starts from 1.
+- When i becomes 5, continue executes.
+- Python skips print(i) for that iteration.
+- The loop continues with 6.
+------------------------------------
+### Example 2: Print only odd numbers using continue
+```python
+for i in range(1, 11):
+    if i % 2 == 0:
+        continue
+
+    print(i)
+```
+Output:
+```text
+1
+3
+5
+7
+9
+```
+__Explanation:__
+- i % 2 == 0 checks whether the number is even.
+- If even, continue skips that iteration.
+- Odd numbers are printed.
+----------------------------------
+
+### Example 3: Using continue with while loop
+```python
+i = 0
+
+while i < 10:
+    i += 1
+
+    if i == 5:
+        continue
+
+    print(i)
+```
+Output:
+```text
+1
+2
+3
+4
+6
+7
+8
+9
+10
+```
+Notice that we increment i before continue. This is important in a while loop. Otherwise, you might accidentally create an infinite loop.
+
+----------------------------------------------
+
+
+
 
 
 
