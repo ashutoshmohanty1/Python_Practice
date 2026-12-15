@@ -301,6 +301,87 @@ Here, we forgot:
 - `Warning:` This program will keep printing 1 until you interrupt it.
 - To stop a running Python program in your terminal, press `Ctrl + C`.
 
+--------------------------------------------------------------
+
+# Lesson 6 – Part 3: break, continue, and pass in Python
+- Python statements that control how loops execute.
+
+1. break
+2. continue
+3. pass
+
+## 1. break statement
+- The `break` statement is used to immediately stop a loop, even if the loop condition is still `True`.
+
+### Example 1: Using break with a for loop
+```python
+for i in range(1, 11):
+    if i == 5:
+        break
+
+    print(i)
+```
+Output:
+```text
+1
+2
+3
+4
+```
+How does it work?
+| Iteration | i | Condition i == 5 | Action |
+| --------- | - | ---------------- | ------ |
+| 1 | 1 | False | Print 1 |
+| 2 | 2 | False | Print 2 |
+| 3 | 3 | False | Print 3 |
+| 4 | 4 | False | Print 4 |
+| 5 | 5 | True | Stop loop |
+
+* When i becomes 5, Python executes `break` and immidiately terminates the loop
+---------------------------
+
+### Example 2: Using break with a while loop
+```python
+i = 1
+
+while i <= 10:
+    if i == 6:
+        break
+
+    print(i)
+    i += 1
+```
+Output:
+```text
+1
+2
+3
+4
+5
+```
+--------------------------
+### Real-world example: Finding a number
+- Imagine you have a list of numbers and want to stop searching once you find the target.
+
+```python
+numbers = [10, 20, 30, 40, 50]
+
+target = 30
+
+for num in numbers:
+    if num == target:
+        print("Number found!")
+        break
+```
+Output:
+```text
+Number found!
+```
+* **Remember:** `break` terminates the nearest enclosing loop, not just the current iteration.
+--------------------------------------------
+
+
+
 
 
 
