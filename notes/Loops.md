@@ -516,3 +516,228 @@ This is very important for interviews and practical programming.
 | break | Terminates the entire nearest loop |
 | continue | Skips the current iteration |
 | pass | Does nothing; acts as a placeholder |
+
+-------------------------------------------------
+
+# Lesson 6 – Part 4: Nested Loops in Python
+
+## 1. What are nested loops?
+A nested loop means __a loop inside another loop__.
+
+In simple words:
+* Outer loop Controls the main repetitions.
+* Inner loop: Executes completely for every iteration of the outer loop.
+
+### Example 1: Basic nested for loop
+```python
+for i in range(1, 4):
+    for j in range(1, 4):
+        print(i, j)
+```
+Output:
+```text
+1 1
+1 2
+1 3
+2 1
+2 2
+2 3
+3 1
+3 2
+3 3
+```
+**How does it works ?**
+Lets understand step by step.
+
+**First iteration:**
+- Outer loop: i = 1
+- Inner loop: j = 1, then j = 2, then j = 3.
+- Inner loop finishes.
+**Second iteration:**
+- Outer loop: i = 2
+- Inner loop starts again from j = 1.
+- Then j = 2 and j = 3.
+**Third iteration:**
+- Outer loop: i = 3
+- Inner loop runs again from j = 1 to j = 3.
+**Execution flow**
+
+Outer loop: i = 1
+
+Inner loop: j = 1 → 2 → 3
+
+Outer loop: i = 2
+
+Inner loop: j = 1 → 2 → 3
+
+Outer loop: i = 3
+
+Inner loop: j = 1 → 2 → 3
+
+The inner loop executes 3 times for each outer iteration.
+
+__Important formula:__
+If the outer loop runs 3 times and the inner loop runs 3 times:
+
+Total executions = 3 × 3 = 9.
+-------------------------------------------------
+
+## 2. Nested loops with different ranges
+Example:
+```python
+for i in range(1, 4):
+    for j in range(1, 5):
+        print(i, j)
+```
+Here:
+- Outer loop run 3 times.
+- Inner loop runs 4 times.
+Total executions = 3 x 4 = 12.
+------------------------------------------
+
+## 3. Printing a multiplication table using nested loops
+Let's print multiplication tables from 2 to 5.
+```python
+for i in range(2, 6):
+    print("Multiplication table of", i)
+
+    for j in range(1, 11):
+        print(i, "x", j, "=", i * j)
+
+    print("-" * 20)
+```
+Output starts like this:
+```text
+Multiplication table of 2
+2 x 1 = 2
+2 x 2 = 4
+2 x 3 = 6
+...
+2 x 10 = 20
+--------------------
+Multiplication table of 3
+3 x 1 = 3
+3 x 2 = 6
+...
+
+```
+**Explanation:**
+- Outer loop selects the multiplication table.
+- Inner loop calculates each multiplication.
+- When the inner loop finishes, the next table begins.
+This is a practical example of nested loops.
+--------------------------------------
+
+## 4. Nested while loops
+We can also put one `while` loop inside another `while` loop.
+
+Example:
+```python
+i = 1
+
+while i <= 3:
+    j = 1
+
+    while j <= 3:
+        print(i, j)
+        j += 1
+
+    i += 1
+```
+Output:
+```text
+1 1
+1 2
+1 3
+2 1
+2 2
+2 3
+3 1
+3 2
+3 3
+```
+**Important:** Notice that `j = 1` is inside the outer loop.
+
+__Why?__
+
+Because every time the outer loop starts a new iteration, we need to reset the inner loop counter.
+
+If you don't reset it, the inner loop might not execute again.
+--------------------------------
+
+## 5. Using break in nested loops
+Remember, `break` only stops the nearest enclosing loop.
+
+Example:
+```python
+for i in range(1, 4):
+    for j in range(1, 4):
+
+        if j == 3:
+            break
+
+        print(i, j)
+```
+Output:
+```text
+1 1
+1 2
+2 1
+2 2
+3 1
+3 2
+```
+Here, the inner loop stops whenever `j == 3`, but the outer loop continues.
+
+This is an important interview concept.
+-----------------------------------------
+
+## 6. Where are nested loops used?
+Some practical applications include:
+- Pattern programming.
+- Multiplication tables.
+- Matrix operations.
+- Working with rows and columns.
+- Comparing items from two collections.
+
+--------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
