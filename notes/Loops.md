@@ -702,13 +702,142 @@ Some practical applications include:
 
 --------------------------------------------------
 
+# Lesson 6 – Part 5: Pattern Programming
 
+## 1. What is pattern programming?
+Pattern programming means using loops to print shapes or designs in the output.
 
+For example:
+```text
+*
+* *
+* * *
+* * * *
+* * * * *
+```
 
+We use nested loops to create these patterns.
 
+## 2. Right-angle star triangle
 
+code:
+```python
+for i in range(1, 6):
+    for j in range(1, i + 1):
+        print("*", end=" ")
+    print()
+```
+Output:
+```text
+*
+* *
+* * *
+* * * *
+* * * * *
+```
 
+How does it works?
 
+| Outer loop(i) | Inner loop runs | Stars printed |
+| :------------ | --------------: | :------------ |
+| 1 | 1 time | * |
+| 2 | 2 times | * * |
+| 3 | 3 times | * * * |
+| 4 | 4 times | * * * * |
+| 5 | 5 times | * * * * * |
+
+The important condition is:
+
+`range(1, i + 1)`
+
+It makes the inner loop run one more time for every new row.
+
+## 3. Inverted right-angle tringle
+
+Code:
+```python
+for i in range(5, 0, -1):
+    for j in range(1, i + 1):
+        print("*", end=" ")
+    print()
+```
+Output:
+```text
+* * * * *
+* * * *
+* * *
+* *
+*
+```
+Here, the outer loop counts backwards from 5 to 1.
+
+## 4. Number triangle
+
+Code:
+```python
+for i in range(1, 6):
+    for j in range(1, i + 1):
+        print(j, end=" ")
+    print()
+```
+Output:
+```text
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5
+```
+Notice that we're printing j, not i.
+
+## 5. Repeated number triangle
+Code:
+```python
+for i in range(1, 6):
+    for j in range(1, i + 1):
+        print(i, end=" ")
+    print()
+```
+Output:
+```text
+1
+2 2
+3 3 3
+4 4 4 4
+5 5 5 5 5
+```
+
+Difference:
+- Printing j gives increasing numbers in each row.
+- Printing i repeats the same number in each row.
+
+## 6. Pyramid star pattern
+
+Code:
+```python
+for i in range(1, 6):
+    for space in range(5 - i):
+        print(" ", end="")
+
+    for star in range(1, 2 * i):
+        print("*", end="")
+
+    print()
+```
+Output:
+```text
+    *
+   ***
+  *****
+ *******
+*********
+```
+This pattern uses two inner loops:
+
+1. First loop prints spaces.
+2. Second loop prints stars.
+
+The spaces position the stars in the center.
 
 
 
