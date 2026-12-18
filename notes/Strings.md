@@ -16,7 +16,8 @@ city = 'India'
 message = """Welcome to Python"""
 ```
 
-**Important:** Python strings are immutable. This means once a string is created, you cannot directly change its individual characters. We'll understand this in detail later.
+**Important:**  Python strings are immutable. This means once a string is created, you cannot directly change its individual characters. We'll understand this in detail later.
+
 ---------------------
 
 ## 2. What is String Indexing?
