@@ -60,6 +60,7 @@ Explanation:
 | language[5] | N |
 
 Remember: Python indexing starts at 0.
+
 ----------------------------
 
 ### B. Negative Indexing
@@ -103,6 +104,7 @@ print(filename[-1])
 ```
 Output: 
 `g`
+
 -----------------------------
 
 ## 3. What is String Slicing?
@@ -153,6 +155,7 @@ YTH
 THO
 PYTHON
 ```
+
 ---------------------------
 
 ## 4. Slicing with omitted start and end
@@ -169,6 +172,7 @@ Output:
 PYT
 ```
 When you don't provide a starting index, Python automatically starts from `0`.
+
 ------------------------------
 
 ### B. Go until the end
@@ -183,6 +187,7 @@ THON
 ```
 
 When you don't provide an ending index, Python goes until the end.
+
 -----------------------------
 
 ### C. Get the complete string
@@ -195,6 +200,7 @@ Output:
 ```text
 PYTHON
 ```
+
 ------------------------------
 
 ## 5. Slicing with Step
@@ -244,6 +250,7 @@ Why?
 Because `-1` tells Python to move backwards through the string.
 
 We'll explore reversing strings in more detail later in this lesson.
+
 ---------------------------------
 
 ## 6. Common mistakes beginners make
@@ -280,6 +287,7 @@ Output:
 Pyt
 ```
 Not `Pyth`.
+
 --------------------------------------------
 
 
