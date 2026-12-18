@@ -100,7 +100,8 @@ filename = "image.jpg"
 
 print(filename[-1])
 ```
-Output: `g`
+Output: 
+`g`
 -----------------------------
 
 ## 3. What is String Slicing?
