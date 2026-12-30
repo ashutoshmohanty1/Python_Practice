@@ -757,6 +757,7 @@ __Real-world use:__ Checking file extensions before processing files.
 Python provides several methods that return either True or False.
 
 | Method | What it checks | Example |
+| ------ | -------------- | ------- |
 | isalpha() | Only alphabetic characters | "Python".isalpha() → True |
 | isdigit()	| Only digits | "123".isdigit() → True" |
 | isalnum() | Only letters and digits | "Python123".isalnum() → True" |
