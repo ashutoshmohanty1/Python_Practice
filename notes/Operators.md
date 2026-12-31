@@ -275,3 +275,89 @@ Output:
 ```text
 WEEKEND!
 ```
+
+---
+
+## Bitwise Operators
+
+Bitwise operators are used to compare (binary) numbers:
+
+Operator =====> Name =====> Description =====> Example
+
+`&` => `AND` => `Sets each bit to 1 if both bits are 1` => `x & y`
+
+`|` => `OR` => `Sets each bit to 1 if one of two bits is 1` => `x | y`
+
+`^` => `XOR` => `Sets each bit to 1 if only one of two bits is 1` => `x ^ y`
+
+`~` => `NOT` => `Inverts all the bits` => ~x
+
+`<<` => `Zero fill left shift` => Shift left by pushing zeros in from the right and let the leftmost bits fall off => `x << 2`
+
+`>>` => `Signed right shift` => `Shift right by pushing copies of the leftmost bit in from the left, and let the rightmost bits fall off` => `x >> 2`
+
+---
+
+Example:
+
+The & operator compares each bit and set it to 1 if both are 1, otherwise it is set to 0:
+
+```python
+# The & operator compares each bit and set it to 1 if both are 1, otherwise it is set to 0
+# 6 = 0110
+# 3 = 0011
+# --------
+# 2 = 0010
+
+print(6 & 3)
+```
+Output:
+```text
+2
+```
+
+The binary representation of 6 is 0110
+
+The binary representation of 3 is 0011
+
+Then the & operator compares the bits and returns 0010, which is 2 in decimal.
+
+---
+
+Example:
+
+The | operator compares each bit and set it to 1 if one or both is 1, otherwise it is set to 0:
+
+```python
+# The | operator compares each bit and set it to 1 if one or both is 1, otherwise it is set to 0
+# 6 = 0110
+# 3 = 0011
+# --------
+# 7 = 0111
+
+print(6 | 3)
+```
+Output:
+```text
+7
+```
+
+---
+
+Example:
+
+The ^ operator compares each bit and set it to 1 if only one is 1, otherwise (if both are 1 or both are 0) it is set to 0:
+
+```python
+# The ^ operator compares each bit and set it to 1 if only one is 1, otherwise it is set to 0
+# 6 = 0110
+# 3 = 0011
+# --------
+# 5 = 0101
+
+print(6 ^ 3)
+```
+Output:
+```text
+5
+```
