@@ -252,3 +252,26 @@ result = None
 if result is None:
     print("No result found")
 ```
+
+---
+
+## Ternary Operator
+
+The ternary operator allows you to assign one value if a condition is true, and another if it is false
+
+Example:-
+
+Assign the value "WEEKEND!" if the number is higher than 5, otherwise "Workday":
+
+```python
+num = 6
+
+x = "WEEKEND!" if num > 5 else "Workday"
+
+print(x)
+```
+
+Output:
+```text
+WEEKEND!
+```
